@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Gayathri S 👋
 
-<!--
-**Gayathri720/Gayathri720** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Graduate | Data Analytics Enthusiast
+📍 Chennai, Tamil Nadu
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+- **Data Analysis:** Microsoft Excel (Advanced), Power BI, DAX
+- **Database:** MySQL — JOINs, Subqueries, Window Functions
+- **Programming:** Python — Pandas, NumPy, Matplotlib, Seaborn
+- **Tools:** MySQL Workbench, Google Colab, Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- 🔗 [Retail Sales Database Analysis](https://github.com/Gayathri720/retail-sales-sql-analysis) — MySQL
+- 🔗 Network Packet Log Analysis — Excel + MySQL + Python + Power BI *(uploading soon)*
+
+## 📜 Certifications
+- Data Analytics & Visualization — Accenture via Forage
+- Generative AI with IBM — Naan Mudhalvan
+- Microsoft Excel for Data Analytics — Infosys Springboard
+
+## 📫 Connect with me
+- LinkedIn: linkedin.com/in/gayathri-s5
+- Email: gayathri01720@gmail.com
+
+
